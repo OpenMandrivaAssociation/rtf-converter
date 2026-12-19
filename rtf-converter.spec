@@ -1,7 +1,7 @@
 Summary:	Converts RTF files to HTML
 Name:		rtf-converter
 Version:	1.1
-Release:	10
+Release:	11
 License:	GPL
 Group:		Publishing
 Source0:	http://www.kaitiaki.org.nz/download/%{name}_%{version}.tar.gz
@@ -21,8 +21,8 @@ tags and given an HTML header. It attempts to produce HTML 4.0
 
 %prep
 %setup -q -n rtf
-%patch0 -p1
-%patch1 -p1 -b .gcc43
+%patch 0 -p1
+%patch 1 -p1 -b .gcc43
 
 %build
 %make
